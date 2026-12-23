@@ -7,7 +7,7 @@
    viewBox="0 0 170.17999 105.03964"
    version="1.1"
    id="svg851399"
-   inkscape:version="1.4.2 (1:1.4.2+202505120737+ebf0e940d0)"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
    sodipodi:docname="graphical_abstract.svg"
    inkscape:export-filename="graphical_abstract.png"
    inkscape:export-xdpi="500"
@@ -29,9 +29,9 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
      showgrid="false"
-     inkscape:zoom="1.0252867"
-     inkscape:cx="347.70764"
-     inkscape:cy="197.01807"
+     inkscape:zoom="2.8999487"
+     inkscape:cx="254.31484"
+     inkscape:cy="100.00177"
      inkscape:window-width="1920"
      inkscape:window-height="995"
      inkscape:window-x="0"
@@ -3443,7 +3443,7 @@
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.09158px;font-family:Montserrat;-inkscape-font-specification:'Montserrat Bold';fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.545594"
          x="75.493774"
          y="73.206444"
-         id="tspan116273"> Kolmogorov--Arnold Networks in Unbounded Domains</tspan></text>
+         id="tspan116273"> Kolmogorov-Arnold Networks in Unbounded Domains</tspan></text>
     <g
        id="g805845"
        transform="matrix(1.1598177,0,0,1.1598177,-10.347849,34.507224)"
