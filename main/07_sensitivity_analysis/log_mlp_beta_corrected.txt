@@ -1,0 +1,14 @@
+[MLP] beta=2.5, N_obs=100, sigma=5.5
+/home/orincon/miniconda3/envs/PIKAN-unbounded-domains-env/lib/python3.12/site-packages/torch/autograd/graph.py:869: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:335.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+
+[MLP] L=3, N=90 | Params: 49,862 | Mean Err: 1.046e-03 | Saved to 'results_mlp/'.
+[MLP] beta=5.0, N_obs=100, sigma=5.5
+
+[MLP] L=3, N=90 | Params: 49,862 | Mean Err: 1.320e-03 | Saved to 'results_mlp/'.
+[MLP] beta=7.5, N_obs=100, sigma=5.5
+
+[MLP] L=3, N=90 | Params: 49,862 | Mean Err: 1.842e-02 | Saved to 'results_mlp/'.
+[MLP] beta=10.0, N_obs=100, sigma=5.5
+
+[MLP] L=3, N=90 | Params: 49,862 | Mean Err: 4.875e-02 | Saved to 'results_mlp/'.
